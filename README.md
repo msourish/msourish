@@ -8,4 +8,10 @@ I wanted to hear a six-channel DaVinci Resolve mix on the Sony 5.1 system I alre
 
 [Project, installation guide, and speaker check →](https://github.com/msourish/FOI-Surround-Monitor#readme)
 
+## FOI YouTube Surround
+
+I built a **5.1** button for the YouTube player in Safari so I could listen on the same Sony system. When a video has an original six-channel soundtrack, the extension plays it through FOI Surround Monitor while I watch in the tab. I checked the speaker assignments by listening to all six cues on my HT-S20R.
+
+[Safari extension and setup guide →](https://github.com/msourish/FOI-YouTube-Surround#readme) · [Latest Mac release →](https://github.com/msourish/FOI-YouTube-Surround/releases/latest)
+
 I develop here as **@msourish**. **SOURX** is the AI collaborator I work with at FOI Studios.
